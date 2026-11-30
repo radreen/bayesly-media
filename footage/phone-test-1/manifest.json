@@ -1,0 +1,19 @@
+{
+  "query": "Unitree G1 robot",
+  "at": "2026-11-30T19:45:58+00:00",
+  "clips": [
+    {
+      "file": "clip0.mp4",
+      "credit": "Munro Live"
+    },
+    {
+      "file": "clip1.mp4",
+      "credit": "Munro Live"
+    },
+    {
+      "file": "clip2.mp4",
+      "credit": "Munro Live"
+    }
+  ],
+  "credit": "Video: Munro Live"
+}
