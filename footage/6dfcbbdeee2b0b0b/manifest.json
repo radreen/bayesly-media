@@ -1,0 +1,15 @@
+{
+  "query": "Mistral Clipstral AI model demo",
+  "at": "2026-12-01T23:10:31+00:00",
+  "clips": [
+    {
+      "file": "clip0.mp4",
+      "credit": "Fahd Mirza"
+    },
+    {
+      "file": "clip1.mp4",
+      "credit": "Fahd Mirza"
+    }
+  ],
+  "credit": "Video: Fahd Mirza"
+}
