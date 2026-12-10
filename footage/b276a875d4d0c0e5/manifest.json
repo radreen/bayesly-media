@@ -1,0 +1,11 @@
+{
+  "query": "Stable Diffusion generating photos",
+  "at": "2026-12-10T22:21:23+00:00",
+  "clips": [
+    {
+      "file": "clip0.mp4",
+      "credit": "The Local Lab"
+    }
+  ],
+  "credit": "Video: The Local Lab"
+}
