@@ -1,0 +1,19 @@
+{
+  "query": "TESS space telescope animation",
+  "at": "2026-12-10T21:22:06+00:00",
+  "clips": [
+    {
+      "file": "clip0.mp4",
+      "credit": "YouTube"
+    },
+    {
+      "file": "clip1.mp4",
+      "credit": "YouTube"
+    },
+    {
+      "file": "clip2.mp4",
+      "credit": "YouTube"
+    }
+  ],
+  "credit": "Video: YouTube"
+}
