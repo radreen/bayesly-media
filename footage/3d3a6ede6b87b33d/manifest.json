@@ -1,0 +1,19 @@
+{
+  "query": "DeepSeek V4.1-Flash-1214 AI model",
+  "at": "2026-12-14T16:25:58+00:00",
+  "clips": [
+    {
+      "file": "clip0.mp4",
+      "credit": "AI\u968f\u98ce"
+    },
+    {
+      "file": "clip1.mp4",
+      "credit": "AI\u968f\u98ce"
+    },
+    {
+      "file": "clip2.mp4",
+      "credit": "AI\u968f\u98ce"
+    }
+  ],
+  "credit": "Video: AI\u968f\u98ce"
+}
