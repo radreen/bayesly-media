@@ -1,0 +1,19 @@
+{
+  "query": "Google Gemini AI agent demo",
+  "at": "2026-12-15T22:08:25+00:00",
+  "clips": [
+    {
+      "file": "clip0.mp4",
+      "credit": "Rob The AI Guy"
+    },
+    {
+      "file": "clip1.mp4",
+      "credit": "Rob The AI Guy"
+    },
+    {
+      "file": "clip2.mp4",
+      "credit": "Rob The AI Guy"
+    }
+  ],
+  "credit": "Video: Rob The AI Guy"
+}
