@@ -1,0 +1,19 @@
+{
+  "query": "robotic arm operating equipment",
+  "at": "2026-12-16T17:00:10+00:00",
+  "clips": [
+    {
+      "file": "clip0.mp4",
+      "credit": "Invention Page"
+    },
+    {
+      "file": "clip1.mp4",
+      "credit": "Invention Page"
+    },
+    {
+      "file": "clip2.mp4",
+      "credit": "Invention Page"
+    }
+  ],
+  "credit": "Video: Invention Page"
+}
