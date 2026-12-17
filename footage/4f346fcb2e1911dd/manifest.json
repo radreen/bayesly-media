@@ -1,0 +1,19 @@
+{
+  "query": "Meta Muse app voice demo",
+  "at": "2026-12-17T19:18:16+00:00",
+  "clips": [
+    {
+      "file": "clip0.mp4",
+      "credit": "AI\u5171\u5275\u30a4\u30ce\u30d9\u30fc\u30b7\u30e7\u30f3"
+    },
+    {
+      "file": "clip1.mp4",
+      "credit": "AI\u5171\u5275\u30a4\u30ce\u30d9\u30fc\u30b7\u30e7\u30f3"
+    },
+    {
+      "file": "clip2.mp4",
+      "credit": "AI\u5171\u5275\u30a4\u30ce\u30d9\u30fc\u30b7\u30e7\u30f3"
+    }
+  ],
+  "credit": "Video: AI\u5171\u5275\u30a4\u30ce\u30d9\u30fc\u30b7\u30e7\u30f3"
+}
